@@ -3,7 +3,7 @@ title: GW2 Optimal Lister
 slug: gw2-optimal-lister
 status: Shipped
 summary: A desktop tool that compares Guild Wars 2 Trading Post prices to suggest profitable listings.
-order: 4
+order: 9
 placement: featured
 presentation: evidence
 preview: image

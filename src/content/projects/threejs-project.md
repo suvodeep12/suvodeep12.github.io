@@ -3,7 +3,7 @@ title: ThreeJS-project
 slug: threejs-project
 status: Archived
 summary: A learning experiment with Three.js that eventually led to Solar.
-order: 5
+order: 10
 placement: archive
 presentation: evidence
 preview: none

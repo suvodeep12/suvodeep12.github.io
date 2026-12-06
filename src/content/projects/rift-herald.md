@@ -3,7 +3,7 @@ title: Rift Herald
 slug: rift-herald
 status: Shipped
 summary: A Discord bot for tracking and announcing League of Legends ranked LP changes.
-order: 3
+order: 8
 placement: featured
 presentation: evidence
 preview: none

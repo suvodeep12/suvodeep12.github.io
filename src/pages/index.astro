@@ -9,7 +9,9 @@ import '../styles/home.css';
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const solar = projects.find((project) => project.data.slug === 'solar');
 const glimmer = projects.find((project) => project.data.slug === 'glimmer');
-const selectedWork = projects.filter((project) => project.data.slug === 'rift-herald' || project.data.slug === 'gw2-optimal-lister');
+const selectedWork = projects.filter(
+	(project) => project.data.placement === 'featured' && project.data.slug !== 'solar' && project.data.slug !== 'glimmer',
+);
 
 if (!solar || !glimmer) throw new Error('Solar and GLIMMER are required homepage projects.');
 ---
@@ -59,7 +61,7 @@ if (!solar || !glimmer) throw new Error('Solar and GLIMMER are required homepage
 		<section class="work-section shell" id="work" aria-labelledby="work-title" data-reveal>
 			<div class="section-heading">
 				<h2 id="work-title">Useful systems, real constraints.</h2>
-				<p>Two projects built around specific communities and workflows.</p>
+				<p>Products and tools built around real people, real data and real hardware: a finance app, a recommender, a review analyser, an AC remote and more.</p>
 			</div>
 			<div class="project-list">
 				{selectedWork.map((project) => (
@@ -91,9 +93,11 @@ if (!solar || !glimmer) throw new Error('Solar and GLIMMER are required homepage
 				<h2 id="about-title">I like software that responds.</h2>
 			</div>
 			<div class="about-section__copy">
-				<p>I build products, tools, and experiments across the browser, desktop, and community spaces they serve.</p>
+				<p>By day I'm a full-stack engineer at AWC Software, working across a Java backend, Python ML services and a React frontend. Before that I shipped MERN apps.</p>
+				<p>Everything on this site is my own work: products, tools and experiments across the browser, mobile, desktop and the occasional microcontroller. I like local-first software that keeps your data on your device.</p>
 				<div class="about-section__links">
 					<a href="https://github.com/suvodeep12" target="_blank" rel="noreferrer">GitHub</a>
+					<a href="https://www.linkedin.com/in/suvodeepghosh" target="_blank" rel="noreferrer">LinkedIn</a>
 				</div>
 			</div>
 		</section>
@@ -103,7 +107,7 @@ if (!solar || !glimmer) throw new Error('Solar and GLIMMER are required homepage
 				<h2 id="contact-title">Want to talk about a build?</h2>
 				<p>For work, collaboration, or a good technical problem.</p>
 			</div>
-			<a class="contact-section__link" href="https://www.linkedin.com/in/suvodeepghosh" target="_blank" rel="noreferrer">Message on LinkedIn</a>
+			<a class="contact-section__link" href="mailto:suvodeepg@gmail.com">suvodeepg@gmail.com</a>
 		</section>
 	</main>
 </BaseLayout>
